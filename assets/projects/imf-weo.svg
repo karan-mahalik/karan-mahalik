@@ -1,23 +1,18 @@
-<svg width="420" height="175" viewBox="0 0 420 175" fill="none" xmlns="http://w3.org">
-  <rect x="1" y="1" width="418" height="173" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
-  <rect x="1" y="1" width="418" height="4" rx="2" fill="#F59E0B"/>
+<svg width="420" height="150" viewBox="0 0 420 150" fill="none" xmlns="http://w3.org">
+  <rect x="1" y="1" width="418" height="148" rx="10" fill="#0D192B" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="1" y="16" width="4" height="118" rx="2" fill="#F59E0B"/>
   
-  <text x="24" y="36" fill="#F59E0B" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">DATA ANALYTICS</text>
-  
-  <text x="24" y="68" fill="#F0F6FC" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">IMF WEO Macro</text>
-  <text x="24" y="96" fill="#F0F6FC" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600">Global Analysis (2015–31)</text>
-  
-  <line x1="24" y1="122" x2="396" y2="122" stroke="#21262D" stroke-width="1"/>
-  
-  <text x="24" y="148" fill="#8B949E" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Excel · SQL Server · Power BI · DAX</text>
-  <text x="322" y="148" fill="#58A6FF" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.5">VIEW REPO →</text>
+  <text x="24" y="34" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">DATA ANALYTICS</text>
+  <text x="24" y="64" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">IMF WEO Global</text>
+  <text x="24" y="88" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Macro Analysis</text>
+  <text x="24" y="128" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11">Excel/ETL · SQL Server · Power BI</text>
 
-  <!-- Minimalist Globe + Trend Line Icon -->
-  <g transform="translate(335, 34)">
-    <rect x="0" y="0" width="56" height="56" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
-    <circle cx="28" cy="28" r="15" stroke="#58A6FF" stroke-width="1.8"/>
-    <ellipse cx="28" cy="28" rx="7" ry="15" stroke="#58A6FF" stroke-width="1.4"/>
-    <line x1="13" y1="28" x2="43" y2="28" stroke="#58A6FF" stroke-width="1.4"/>
-    <polyline points="17,34 24,27 30,30 39,20" stroke="#F59E0B" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
+  <rect x="334" y="32" width="60" height="60" rx="12" fill="#132640" stroke="#254875" stroke-width="1.2"/>
+  <circle cx="364" cy="62" r="16" stroke="#F59E0B" stroke-width="2" fill="none"/>
+  <ellipse cx="364" cy="62" rx="7" ry="16" stroke="#F59E0B" stroke-width="1.6" fill="none"/>
+  <line x1="348" y1="62" x2="380" y2="62" stroke="#F59E0B" stroke-width="1.6"/>
+  <line x1="351" y1="53" x2="377" y2="53" stroke="#F59E0B" stroke-width="1.2"/>
+  <line x1="351" y1="71" x2="377" y2="71" stroke="#F59E0B" stroke-width="1.2"/>
+
+  <text x="330" y="128" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6">VIEW REPO ↗</text>
 </svg>
