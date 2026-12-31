@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="226" viewBox="0 0 720 226" role="img" aria-labelledby="title description">
+<title id="title">IMF WEO Global Macro Analysis clickable project card</title>
+<desc id="description">Global macroeconomic analysis using IMF World Economic Outlook data. Excel ETL, SQL Server, T-SQL, Star Schema, Power BI and DAX.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1628"/><stop offset="1" stop-color="#153149"/></linearGradient></defs>
+<rect x="1.5" y="1.5" width="717" height="223" rx="18" fill="url(#bg)" stroke="#37546C" stroke-width="2"/>
+<rect x="27" y="26" width="4" height="173" rx="2" fill="#77E6D4"/>
+<text x="49" y="49" font-family="Arial,Helvetica,sans-serif" fill="#77E6D4" font-size="13" font-weight="700" letter-spacing="1.4">MACROECONOMIC BI</text>
+<text x="48" y="96" font-family="Arial,Helvetica,sans-serif" fill="#F5FBFF" font-size="31" font-weight="700">IMF WEO Global</text>
+<text x="48" y="135" font-family="Arial,Helvetica,sans-serif" fill="#F5FBFF" font-size="28" font-weight="700">Macro Analysis · 2015–2031</text>
+<path d="M48 162H535" stroke="#35566A" stroke-width="2"/>
+<text x="49" y="191" font-family="Arial,Helvetica,sans-serif" fill="#C3D6E5" font-size="15">Excel ETL · SQL Server · T-SQL · Power BI · DAX</text>
+<rect x="582" y="50" width="110" height="110" rx="17" stroke="#3B6D85" fill="#112D43"/>
+<g transform="translate(603 70)" stroke="#77E6D4" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 65V12M5 65H62"/><path d="M13 53L27 39L38 45L57 19"/><path d="M47 19H57V29"/>
+<circle cx="13" cy="53" r="3" fill="#77E6D4"/><circle cx="27" cy="39" r="3" fill="#77E6D4"/><circle cx="38" cy="45" r="3" fill="#77E6D4"/>
+</g>
+<text x="590" y="194" font-family="Arial,Helvetica,sans-serif" fill="#77E6D4" font-size="13" font-weight="700">VIEW REPO ↗</text>
+</svg>
