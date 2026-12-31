@@ -32,6 +32,9 @@ I work with SQL, Power BI, Excel, and Python to turn structured data into clear 
 
 <table>
 <tr>
+<td colspan="2"><a href="https://github.com/karan-mahalik/IMF-WEO-Global-Macro-Analysis" title="Open IMF WEO Global Macro Analysis"><img width="100%" src="assets/projects/imf-weo.svg" alt="IMF WEO Global Macro Analysis, 2015 to 2031" /></a></td>
+</tr>
+<tr>
 <td width="50%"><a href="https://github.com/karan-mahalik/UrbanCartAnalysis" title="Open UrbanCart Sales &amp; Customer Analytics"><img width="100%" src="assets/projects/urbancart.svg" alt="UrbanCart Sales &amp; Customer Analytics" /></a></td>
 <td width="50%"><a href="https://github.com/karan-mahalik/PizzaSalesAnalysis" title="Open Pizza Sales Performance Analysis"><img width="100%" src="assets/projects/pizza.svg" alt="Pizza Sales Performance Analysis" /></a></td>
 </tr>
@@ -40,12 +43,13 @@ I work with SQL, Power BI, Excel, and Python to turn structured data into clear 
 
 Both repositories now contain the uploaded original data files, original SQL scripts, Power BI reports, and supporting project documentation, organized into dedicated folders. **The files have not yet been independently validated for data correctness, SQL execution, privacy or Power BI refresh.** Project descriptions below are from my supplied resume.
 
-| Project | Scope described in my resume | GitHub project |
+| Project | Scope | GitHub project |
 | --- | --- | --- |
+| **IMF WEO Global Macro Analysis (2015–2031)** | Seven IMF indicators across 196 economies; Excel ETL, SQL Server star schema, 8 semantic views, 7 T-SQL analytical modules and a four-page Power BI report with 7 DAX measures | [IMF-WEO-Global-Macro-Analysis](https://github.com/karan-mahalik/IMF-WEO-Global-Macro-Analysis) |
 | **Pizza Sales Performance Analysis** | Sales and order KPIs, demand trends, product comparisons, Power BI reporting and DAX measures | [PizzaSalesAnalysis](https://github.com/karan-mahalik/PizzaSalesAnalysis) |
 | **UrbanCart Sales & Customer Analytics** | Data quality, SQL views, revenue trends, repeat customers, returns, delivery metrics and Power BI reporting | [UrbanCartAnalysis](https://github.com/karan-mahalik/UrbanCartAnalysis) |
 
-Each project includes a [pizza case-study summary](case-studies/pizza-sales-performance.md) or [UrbanCart case-study summary](case-studies/urbancart-sales-customer.md) showing the planned evidence and verification status. Example SQL and DAX are labeled as **illustrative**, not original or independently executed.
+The [IMF WEO macro analysis case study](case-studies/imf-weo-global-macro-analysis.md) records the supplied scope, reported findings and validation caveats. The [pizza case study](case-studies/pizza-sales-performance.md) and [UrbanCart case study](case-studies/urbancart-sales-customer.md) show their respective project evidence and verification status. IMF figures are author-supplied and have not been independently recalculated in this portfolio update.
 
 ## Public development projects
 
